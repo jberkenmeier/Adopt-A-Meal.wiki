@@ -13,7 +13,7 @@
 2. Once Homebrew has been successfully installed, you can go ahead and install Composer using: 
    `brew install composer`
 
-3. After Composer has finished installing, Laravel can be installed with:
+3. After Composer has finished installing, Laravel can be installed with:<br/>
    `composer global require "laravel/installer=~1.1"`
 
 4. You'll also need to append `~/.composer/vendor/bin` to your PATH. This can be done with
