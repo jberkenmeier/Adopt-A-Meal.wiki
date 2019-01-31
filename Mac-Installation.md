@@ -23,4 +23,4 @@
 
 - you can run local development through PHPStorm and IntelliJ IDEA using the following [guide](https://www.jetbrains.com/help/phpstorm/laravel.html). 
 
-6.(Optional) You can also download MAMP for help with local development. Download the .pkg file for Mac and follow the installation instructions. If you decide to use MAMP you'll have to create a copy of repository and move it to the application's ``htdocs`` folder doing the following: ``cp -r /path/to/Adopt-A-Meal/ /Applications/MAMP/htdocs/``
+6. (Optional) You can also download MAMP for help with local development. Download the .pkg file for Mac and follow the installation instructions. If you decide to use MAMP you'll have to create a copy of repository and move it to the application's ``htdocs`` folder doing the following: ``cp -r /path/to/Adopt-A-Meal/ /Applications/MAMP/htdocs/``
