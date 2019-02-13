@@ -1,9 +1,10 @@
 Required:
-PHP - [PHP](http://us1.php.net/downloads.php)
-Composer - Composer
-Git - GIT
-IDE (recommended it have a built in terminal i.e. PHPStorm, IntelliJ, Visual Studio etc.)
-WAMP optional. WAMP includes easy installation of PHP, Apache, and MySQL. WAMP
+
+* PHP - [PHP](http://us1.php.net/downloads.php)
+* Composer - [Composer](https://getcomposer.org/)
+* Git - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+* IDE (recommended it have a built in terminal i.e. PHPStorm, IntelliJ, Visual Studio etc.)
+* WAMP optional. WAMP includes easy installation of PHP, Apache, and MySQL. [WAMP](http://www.wampserver.com/en/)
 
 
 1.	Follow links to install PHP and Composer. Make sure to include both to your PATH environment variable in order to run commands. To do this go to Settings -> search for system environment variables -> click Environment Variables button -> under system variables find PATH variable and double click ->click new -> add path to composer bin (i.e. \composer\vendor\bin) and php bin folder (i.e. \bin\php\php_version) -> click OK
