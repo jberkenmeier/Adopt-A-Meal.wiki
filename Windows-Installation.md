@@ -9,8 +9,11 @@ Required:
 
 1.	Follow links to install PHP and Composer. Make sure to include both to your PATH environment variable in order to run commands. To do this go to Settings -> search for system environment variables -> click Environment Variables button -> under system variables find PATH variable and double click ->click new -> add path to composer bin (i.e. \composer\vendor\bin) and php bin folder (i.e. \bin\php\php_version) -> click OK
 2.	Make sure PHP and Composer is installed properly by running version commands in a terminal 
+
               >php -v (should give php version that you are running and other info)
+
               >composer –version (gives composer version)
+
 3.	Next you’ll want to clone the project repository. You can do this from command line by git clone https://github.com/jberkenmeier/Adopt-A-Meal.git (link subject to change). If using WAMP you will want to clone this into the www directory provided when installing WAMP.
 4.	Now that you have to project ready to go there might be a few things you want to do. It is always good to run 
 	       > composer update 
