@@ -20,6 +20,7 @@ Required:
 	       > composer update 
 
 to keep dependencies up to date. If using WAMP you might need to configure the apache httpd-vhosts.conf file and add the path to your project in the Document Root section.
+
 5.	Running Project: From command line within IDE you can simply run
 
 	       > php artisan serve
